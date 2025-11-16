@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+<body class="dark">
+  <header class="topbar">
+    <div class="brand">📋 Travel Feedback Dashboard</div>
+    <div class="top-controls">
+      <button id="themeToggle" class="btn small">🌓 Theme</button>
+      <button id="downloadPDF" class="btn small">📄 PDF</button>
+      <button id="downloadExcel" class="btn small">📊 Excel</button>
+      <button id="downloadGraph" class="btn small">🖼 JPG</button>
+      <a class="admin-btn" href="index.html">User Form</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="stats-grid card">
+      <div class="stat"><div class="stat-title">Total</div><div id="total" class="stat-value">—</div></div>
+      <div class="stat"><div class="stat-title">Average</div><div id="avg" class="stat-value">—</div></div>
+      <div class="stat"><div class="stat-title">Most Popular</div><div id="popular" class="stat-value">—</div></div>
+    </section>
+
+    <section class="chart-card card">
+      <div class="chart-header"><h2>Rating Distribution</h2></div>
+      <div class="chart-scroll"><canvas id="ratingChart" height="220"></canvas></div>
+    </section>
+
+    <section class="table-card card">
+      <h3>All Feedbacks</h3>
+      <div class="table-scroll">
+        <table id="feedbackTable"><thead>
+          <tr><th>Name</th><th>From</th><th>To</th><th>Date</th><th>Feedback</th><th>Rating</th></tr>
+        </thead><tbody></tbody></table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">Exports enabled • Theme toggle added</footer>
+  <script src="script.js"></script>
+</body>
+</html>

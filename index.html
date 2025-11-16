@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Travel Feedback Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+  <header class="topbar">
+    <div class="brand">🌌 Travel Feedback</div>
+    <a class="admin-btn" href="login.html">Admin Login</a>
+  </header>
+
+  <main class="container">
+    <h1>Share your travel experience</h1>
+
+    <form id="feedbackForm" class="card">
+      <label>Name</label>
+      <input type="text" name="name" required />
+
+      <label>From</label>
+      <input type="text" name="from" required />
+
+      <label>To</label>
+      <input type="text" name="to" required />
+
+      <label>Date of Travel</label>
+      <input type="date" name="dateOfTravel" required />
+
+      <label>Feedback</label>
+      <textarea name="feedback" rows="4" required></textarea>
+
+      <label>Rating (1–5)</label>
+      <input type="number" name="rating" min="1" max="5" required />
+
+      <div class="actions">
+        <button type="submit" class="btn primary">Submit Feedback</button>
+      </div>
+
+      <p id="msg" class="msg"></p>
+    </form>
+  </main>
+
+  <footer class="footer">Made with ❤️ for better travel experiences</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

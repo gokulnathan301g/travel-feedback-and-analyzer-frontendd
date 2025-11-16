@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+  <header class="topbar">
+    <div class="brand">🌌 Travel Feedback</div>
+    <a class="admin-btn" href="index.html">Back</a>
+  </header>
+
+  <main class="container">
+    <h1>Admin Login</h1>
+
+    <form id="loginForm" class="card small">
+      <label>Username</label>
+      <input type="text" name="username" required />
+
+      <label>Password</label>
+      <input type="password" name="password" required />
+
+      <div class="actions">
+        <button type="submit" class="btn primary">Sign in</button>
+      </div>
+
+      <p id="loginMsg" class="msg"></p>
+    </form>
+  </main>
+  <footer class="footer">Admin area — only authorized users</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
